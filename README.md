@@ -1,6 +1,6 @@
-# Java and JavaScript Portfolio Projects
+# Portfolio Projects
 
-Two AI-assisted portfolio demos prepared for Pranav Rakesh Yewale.
+AI-assisted portfolio demos prepared for Pranav Rakesh Yewale.
 
 ## Java Inventory Report
 
@@ -21,3 +21,7 @@ node javascript-expenses/report.mjs javascript-expenses/sample.json
 ```
 
 Expected totals: Books 1200 cents and Travel 800 cents.
+
+## LinkedIn project demos
+
+[Browse the demos and run instructions](linkedin-demos/README.md) for the resume analyzer, chatbot, desktop calculator, Java hotel and railway reservations, machine learning classifier, and C++/HTML visualization.
