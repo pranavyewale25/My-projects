@@ -1,0 +1,3 @@
+Sample resume for the portfolio demo
+Skills: Python, SQL, Git
+Project: Command-line data quality checker
