@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" role="img" aria-labelledby="title desc">
+<title id="title">Sample daily reservations</title>
+<desc id="desc">Monday 12, Tuesday 8, Wednesday 17, Thursday 14, Friday 10.</desc>
+<rect width="420" height="230" fill="white"/>
+<path d="M25 195H400" stroke="#334155"/>
+<rect x="40" y="87" width="44" height="108" fill="#155e75"/>
+<text x="62" y="82" text-anchor="middle">12</text>
+<text x="62" y="216" text-anchor="middle">Mon</text>
+<rect x="114" y="123" width="44" height="72" fill="#155e75"/>
+<text x="136" y="118" text-anchor="middle">8</text>
+<text x="136" y="216" text-anchor="middle">Tue</text>
+<rect x="188" y="42" width="44" height="153" fill="#155e75"/>
+<text x="210" y="37" text-anchor="middle">17</text>
+<text x="210" y="216" text-anchor="middle">Wed</text>
+<rect x="262" y="69" width="44" height="126" fill="#155e75"/>
+<text x="284" y="64" text-anchor="middle">14</text>
+<text x="284" y="216" text-anchor="middle">Thu</text>
+<rect x="336" y="105" width="44" height="90" fill="#155e75"/>
+<text x="358" y="100" text-anchor="middle">10</text>
+<text x="358" y="216" text-anchor="middle">Fri</text>
+</svg>
